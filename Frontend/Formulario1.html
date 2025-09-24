@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Calculo del Pago</title>
+	<link rel="stylesheet" type="text/css" href="CSS/estilos.css">
+	<script src="JS/Script.js" defer></script>
+</head>
+<body>
+	<div class="container">
+		<a href="index.html">Ir a index</a>
+		<h1 id="texto">Calculo del Pago</h1> <!--El servidor es el unico que puede hacer que os datos se guarden en la base de datos-->
+	<form id="formulario"> <!--POST se pone para ocultar los datos a la hora de ingresarlos (oculta la informacion del URL)-->
+		<label class="form-label" for="nombre">Nombre completo</label>
+		<input class="form-control" type="text" name="nombre" id="nombre" placeholder="Nombre">
+		<label class="form-label" for="meses">¿Cuanto meses lleva trabajando?</label>
+		<input class="form-control" type="number" name="meses" id="meses" placeholder="Meses trabajados">
+		<label class="form-label" for="salario">¿De cuanto es su salario base?</label>
+		<input class="form-control" type="number" step="0.01" name="salario" id="salario" placeholder="Salario base">
+		<div class="boton-centro">
+		<button class="btn btn-outline-primary" type="submit">Calcular</button>
+		</div>
+		<label class="form-label" for="nombreEm">Nombre del empleado</label>
+		<input class="form-control" type="text" name="nombreEm" id="nombreEm" placeholder="Nombre del empleado" readonly>
+		<label class="form-label" for="totalA">Total por aguinaldo</label>
+		<input class="form-control" type="number" name="totalA" id="totalA" placeholder="Total por aguinaldo" readonly>
+		<label class="form-label" for="totalP">Total a pagar</label>
+		<input class="form-control" type="number" name="totalP" id="totalP" placeholder="Total a pagar" readonly>
+
+		<div id="respuesta"></div>
+	</form>
+	</div>
+</body>
+</html>
